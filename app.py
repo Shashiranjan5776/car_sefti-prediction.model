@@ -98,11 +98,11 @@ Select the vehicle's specifications below to run the assessment.
 
 developer_info = """
 ### About the Developer
-**Created by:** Chandan Saroj
+**Created by:** Shashi Ranjan
 
-* **LinkedIn:** [Connect with me](YOUR_LINKEDIN_URL_HERE)
-* **GitHub:** [Check out my projects](YOUR_GITHUB_URL_HERE)
-* **Instagram:** [Follow me](YOUR_INSTAGRAM_URL_HERE)
+* **LinkedIn:** [Connect with me]https://www.linkedin.com/in/shashi-ranjan-5771b4421?trk=contact-info)
+* **GitHub:** [Check out my projects](https://github.com/Shashiranjan5776/car_sefti-prediction.model/edit/main/app.py)
+* **Instagram:** [Follow me](Shashiranjan5776)
 
 ---
 ### 🛠️ Tools & Technologies Used
